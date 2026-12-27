@@ -1,0 +1,107 @@
+YaliRPC — ÖZEL MÜLKİYET YAZILIM LİSANSI (TÜM HAKLARI SAKLIDIR)
+YaliRPC — PROPRIETARY SOFTWARE LICENSE (ALL RIGHTS RESERVED)
+
+Copyright © 2026–2027 Yusuf Ali Yaylacı. Tüm Hakları Saklıdır / All Rights Reserved.
+
+================================================================================
+TÜRKÇE LİSANS METNİ
+================================================================================
+
+1. MÜLKİYET VE TELİF HAKKI
+"YaliRPC" yazılımı, derlenmiş çalıştırılabilir dosyaları (YaliRPC.exe), sürüm
+manifestleri, simgeleri, marka adları ("YaliRPC", "YaliFM", "Yusuf Ali Yaylacı"),
+dokümantasyonu ve ilgili tüm bileşenleri (topluca "Yazılım") münhasıran
+Yusuf Ali Yaylacı'nın ("Hak Sahibi") fikri mülkiyetindedir ve 5846 sayılı Fikir
+ve Sanat Eserleri Kanunu (FSEK) ile uluslararası telif hakkı sözleşmeleri
+(Bern Sözleşmesi ve WIPO anlaşmaları dahil) kapsamında korunmaktadır.
+
+2. SINIRLI KULLANIM HAKKI
+Hak Sahibi, bu lisans şartlarına eksiksiz uymanız koşuluyla size yalnızca;
+  - Yazılımın değiştirilmemiş resmi sürümünü sadece resmi dağıtım adresi olan
+    "https://github.com/yusufaliyaylaci/yalirpc" üzerinden indirme ve
+  - Kendi kişisel cihazınızda, yalnızca resmi "https://yusufaliyaylaci.com"
+    hizmetleriyle birlikte kişisel ve ticari olmayan amaçla çalıştırma
+konusunda münhasır olmayan, devredilemez, alt lisanslanamaz ve Hak Sahibi
+tarafından her zaman geri alınabilir sınırlı bir kullanım izni verir.
+
+3. KESİN YASAKLAR
+Hak Sahibi'nin önceden alınmış açık ve yazılı izni olmaksızın aşağıdakilerin
+tamamı KESİNLİKLE YASAKTIR:
+  a) Yazılımı kısmen veya tamamen kopyalamak, çoğaltmak veya arşivlemek;
+  b) Yazılımı herhangi bir web sitesinde, depoda (repository), forumda, bulut
+     servisinde, paket yöneticisinde veya başka bir mecrada yeniden dağıtmak,
+     paylaşmak, yayınlamak veya yansıtmak (mirror / re-host);
+  c) Yazılımı değiştirmek, uyarlamak, yamalamak (patch), türev eser oluşturmak
+     veya başka bir yazılım/paket içine gömmek;
+  d) Yazılım üzerinde tersine mühendislik (reverse engineering), kaynak koda
+     dönüştürme (decompile), ayrıştırma (disassemble) yapmak veya kaynak kodunu,
+     algoritmalarını ya da güvenlik/köken (origin) kontrollerini çözmeye veya
+     aşmaya çalışmak;
+  e) Yazılımı satmak, kiralamak, ödünç vermek, alt lisanslamak veya doğrudan ya
+     da dolaylı herhangi bir ticari amaçla kullanmak;
+  f) Yazılım üzerindeki telif hakkı bildirimlerini, marka adlarını, logoları
+     veya dijital bütünlük/doğrulama mekanizmalarını kaldırmak, gizlemek ya da
+     değiştirmek.
+
+4. FESHETME VE HUKUKİ YAPTIRIM
+Bu lisansın herhangi bir hükmünün ihlali halinde kullanım izniniz herhangi bir
+bildirime gerek kalmaksızın kendiliğinden sona erer ve elinizdeki tüm kopyaları
+derhal imha etmeniz gerekir. Hak Sahibi, izinsiz kopyalama, paylaşma, dağıtım
+veya tersine mühendislik eylemlerine karşı 5846 sayılı FSEK ve ilgili ulusal /
+uluslararası mevzuat uyarınca her türlü hukuki ve cezai yola (DMCA kaldırma
+talepleri, tazminat ve ceza davaları dahil) başvurma hakkını saklı tutar.
+
+5. GARANTİ REDDİ VE SORUMLULUK SINIRLAMASI
+Yazılım "OLDUĞU GİBİ" (AS IS) sunulmaktadır. Hak Sahibi, belirli bir amaca
+uygunluk veya kesintisiz çalışma dahil açık ya da zımni hiçbir garanti vermez.
+Yazılımın kullanımından veya kullanılamamasından doğabilecek doğrudan veya
+dolaylı zararlardan Hak Sahibi sorumlu tutulamaz.
+
+================================================================================
+ENGLISH LICENSE TERMS
+================================================================================
+
+1. OWNERSHIP AND COPYRIGHT
+The "YaliRPC" software, including all compiled binaries (YaliRPC.exe), release
+manifests, icons, trademarks ("YaliRPC", "YaliFM", "Yusuf Ali Yaylacı"),
+documentation, and associated materials (collectively, the "Software") are the
+exclusive intellectual property of Yusuf Ali Yaylacı (the "Rights Holder") and
+are protected under Law No. 5846 on Intellectual and Artistic Works (Republic
+of Türkiye) and international copyright treaties (including the Berne
+Convention and WIPO treaties).
+
+2. LIMITED PERSONAL LICENSE
+Subject to strict compliance with this License, the Rights Holder grants you a
+limited, non-exclusive, non-transferable, non-sublicensable, revocable license
+solely to download the official unmodified Software directly from
+"https://github.com/yusufaliyaylaci/yalirpc" and execute it on your personal
+device strictly for personal, non-commercial use with official
+"https://yusufaliyaylaci.com" services.
+
+3. STRICT PROHIBITIONS
+Without the prior express written permission of the Rights Holder, you may NOT:
+  a) Copy, reproduce, or duplicate the Software in whole or in part;
+  b) Redistribute, share, publish, mirror, or re-host the Software on any
+     website, repository, package manager, cloud storage, or distribution channel;
+  c) Modify, patch, adapt, create derivative works from, or bundle the Software;
+  d) Reverse engineer, decompile, disassemble, or attempt to extract source
+     code, internal logic, or bypass security/origin checks of the Software;
+  e) Sell, rent, lease, sublicense, or use the Software for any direct or
+     indirect commercial purpose;
+  f) Remove, alter, or obscure any copyright notices, trademarks, logos, or
+     integrity checks.
+
+4. TERMINATION AND ENFORCEMENT
+Any breach of this License automatically terminates your rights immediately,
+and you must destroy all copies in your possession. The Rights Holder reserves
+all legal remedies, including DMCA takedown notices and civil/criminal actions.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE RIGHTS HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE.
+
+================================================================================
+İletişim / Contact: yusufaliyaylaci@gmail.com
+Web: https://yusufaliyaylaci.com
+================================================================================
